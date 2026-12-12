@@ -1,0 +1,93 @@
+/* Couleurs et polices : modifiez ici pour changer tout le site */
+:root {
+  --encre: #0b2a4a;
+  --fond: #f6fbfd;
+  --accent: #1457b0;
+  --profond: #0b5570;
+  --soleil: #f5b93b;
+  --ciel: #d8eff8;
+}
+@font-face { font-family: Titres; src: url("fonts/titres.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Texte; src: url("fonts/texte.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 400 1.0625rem/1.6 Texte, system-ui, sans-serif; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: Titres, system-ui, sans-serif; line-height: 1.08; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 5.6vw, 4.4rem); font-weight: 750; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 700; letter-spacing: -.01em; }
+h3 { font-size: 1.25rem; font-weight: 650; }
+p { max-width: 62ch; }
+:focus-visible { outline: 3px solid var(--soleil); outline-offset: 3px; }
+.page { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+.alerte { margin: 0; padding: .75rem 1.25rem; background: var(--soleil); max-width: none; }
+
+.entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; padding-block: 1.25rem; }
+.marque { font: 750 1.4rem Titres, sans-serif; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+nav a { text-decoration: none; padding-block: .25rem; border-bottom: 2px solid transparent; }
+nav a:hover { border-color: var(--accent); }
+
+.accueil { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding-block: 2rem 5rem; }
+.intro { font-size: 1.2rem; margin-bottom: 2rem; }
+.bouton { display: inline-block; background: var(--accent); color: #fff; font-weight: 650; text-decoration: none; padding: .85rem 1.6rem; border-radius: 999px; }
+.bouton:hover { background: var(--encre); }
+
+/* Les quatre carrés de l'accueil, assemblés comme une couverture */
+.mosaique { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px; border: 3px dashed var(--accent); border-radius: 18px; }
+.mosaique button { position: relative; border: 0; padding: 0; background: none; cursor: pointer; border-radius: 10px; overflow: hidden; aspect-ratio: 1; color: var(--encre); font: 650 1rem Texte, sans-serif; }
+.mosaique img { width: 100%; height: 100%; object-fit: cover; }
+.mosaique span { position: absolute; left: .5rem; bottom: .5rem; background: var(--fond); border-radius: 999px; padding: .2rem .75rem; }
+
+/* Bordure au point coquille */
+.bande { position: relative; padding-block: 3.5rem 4rem; margin-block: 18px; }
+.bande::before, .bande::after { content: ""; position: absolute; left: 0; right: 0; height: 18px; background: radial-gradient(circle at 18px 18px, var(--bande) 17.5px, transparent 18px) repeat-x 0 0 / 36px 18px; }
+.bande::before { bottom: 100%; }
+.bande::after { top: 100%; transform: scaleY(-1); }
+.bande-ciel { --bande: var(--ciel); background: var(--bande); }
+.bande-profonde { --bande: var(--profond); background: var(--bande); color: #fff; }
+
+.filtres { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+.filtres button { font: 600 .95rem Texte, sans-serif; color: var(--encre); background: transparent; border: 2px solid var(--encre); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; }
+.filtres button[aria-pressed="true"] { background: var(--encre); color: #fff; }
+.grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2.25rem 1.5rem; }
+.grille img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin-bottom: .85rem; }
+.grille h3 { margin-bottom: .25rem; }
+.grille p { margin: 0; }
+.grille .prix { font-weight: 700; margin-top: .35rem; }
+
+.commande { padding-block: 4.5rem; }
+.etapes { list-style: none; counter-reset: etape; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
+.etapes li { counter-increment: etape; border-top: 3px dashed var(--profond); padding-top: 1rem; }
+.etapes li::before { content: counter(etape); display: grid; place-items: center; width: 2.4rem; height: 2.4rem; margin-bottom: .9rem; border-radius: 50%; background: var(--soleil); font: 750 1.15rem Titres, sans-serif; }
+.etapes p { margin: 0; }
+
+.apropos { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 3rem; align-items: center; padding-bottom: 4.5rem; }
+.apropos img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 999px 999px 14px 14px; }
+.apropos p { white-space: pre-line; }
+
+.liens { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.5rem; }
+.liens .bouton { background: #fff; color: var(--encre); }
+.liens .bouton:hover { background: var(--soleil); }
+
+footer { padding-block: 2rem; font-size: .95rem; }
+summary { cursor: pointer; }
+
+.grille li { display: flex; flex-direction: column; align-items: flex-start; }
+.grille .pedir { margin-top: auto; padding-top: .6rem; color: var(--accent); font-weight: 650; }
+
+@media (max-width: 760px) {
+  .accueil, .apropos { grid-template-columns: 1fr; gap: 2rem; }
+  .accueil { padding-bottom: 3.5rem; }
+  .apropos img { max-width: 320px; margin-inline: auto; }
+  .grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .9rem; }
+  .grille h3 { font-size: 1.05rem; }
+  .grille p { font-size: .9rem; line-height: 1.45; }
+}
+@media (max-width: 480px) {
+  nav { width: 100%; justify-content: space-between; gap: .25rem .75rem; font-size: .95rem; }
+  .mosaique span { font-size: .8rem; line-height: 1.25; padding-inline: .5rem; right: auto; max-width: calc(100% - 1rem); border-radius: 10px; text-align: left; }
+}

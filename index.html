@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paraíso Azul Crochet | Tejidos a mano en Venezuela</title>
+  <meta property="og:title" content="Paraíso Azul Crochet">
+  <meta property="og:description" content="Ropa, carteras y decoración tejidas a crochet, por encargo.">
+  <meta name="description" content="Ropa, carteras, accesorios y decoración tejidos a crochet, hechos a mano por encargo en Venezuela.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <p id="alerte" class="alerte" hidden></p>
+  <noscript><p class="alerte">Activa JavaScript para ver las creaciones.</p></noscript>
+
+  <header class="entete page">
+    <a class="marque" href="#inicio" data-texte="marque.nom"></a>
+    <nav aria-label="Menú principal">
+      <a href="#creaciones">Creaciones</a>
+      <a href="#encargos">Encargos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="accueil page">
+      <div>
+        <h1 data-texte="accueil.titre"></h1>
+        <p class="intro" data-texte="accueil.texte"></p>
+        <a class="bouton" href="#contacto" data-texte="accueil.bouton"></a>
+      </div>
+      <div id="mosaique" class="mosaique"></div>
+    </section>
+
+    <section id="creaciones" class="bande bande-ciel">
+      <div class="page">
+        <h2>Creaciones</h2>
+        <div id="filtres" class="filtres" role="group" aria-label="Filtrar por categoría"></div>
+        <ul id="grille" class="grille"></ul>
+      </div>
+    </section>
+
+    <section id="encargos" class="commande page">
+      <h2 data-texte="commande.titre"></h2>
+      <ol id="etapes" class="etapes"></ol>
+    </section>
+
+    <section id="sobre-mi" class="apropos page">
+      <img id="portrait" alt="" width="800" height="1000">
+      <div>
+        <h2 data-texte="apropos.titre"></h2>
+        <p data-texte="apropos.texte"></p>
+      </div>
+    </section>
+
+    <section id="contacto" class="bande bande-profonde">
+      <div class="page">
+        <h2 data-texte="contact.titre"></h2>
+        <p class="intro" data-texte="contact.texte"></p>
+        <div id="liens" class="liens"></div>
+        <p data-texte="contact.ville"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page">
+    <p><span data-texte="marque.nom"></span>. Tejido a mano en Venezuela.</p>
+    <p>Esta página no usa cookies publicitarias ni mide las visitas. El servidor que la aloja (GitHub) puede registrar tu dirección IP por seguridad. Los datos que envíes por mensaje se usan solo para atender tu pedido.</p>
+  </footer>
+</body>
+</html>

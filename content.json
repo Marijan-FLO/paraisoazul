@@ -1,0 +1,103 @@
+{
+  "marque": {
+    "nom": "Paraíso Azul Crochet",
+    "description": "Ropa, carteras, accesorios y decoración tejidos a crochet, hechos a mano por encargo en Venezuela."
+  },
+  "accueil": {
+    "titre": "Tejidos a mano, hechos para ti",
+    "texte": "Ropa, carteras y detalles para tu hogar en crochet. Elige un modelo o cuéntame tu idea y escogemos juntas los colores y la talla.",
+    "bouton": "Hacer un encargo"
+  },
+  "creations": [
+    {
+      "nom": "Chaleco de cuadros granny",
+      "categorie": "Ropa",
+      "description": "Ejemplo para reemplazar: material, tallas, colores.",
+      "prix": "",
+      "photo": "/images/vetement-1.svg"
+    },
+    {
+      "nom": "Top calado de verano",
+      "categorie": "Ropa",
+      "description": "Ejemplo para reemplazar: material, tallas, colores.",
+      "prix": "",
+      "photo": "/images/vetement-2.svg"
+    },
+    {
+      "nom": "Cobija para la sala",
+      "categorie": "Hogar",
+      "description": "Ejemplo para reemplazar: medidas, hilo, cuidados.",
+      "prix": "",
+      "photo": "/images/maison-1.svg"
+    },
+    {
+      "nom": "Forro de cojín",
+      "categorie": "Hogar",
+      "description": "Ejemplo para reemplazar: medidas, hilo, cuidados.",
+      "prix": "",
+      "photo": "/images/maison-2.svg"
+    },
+    {
+      "nom": "Colgante de flor",
+      "categorie": "Accesorios para carteras",
+      "description": "Ejemplo para reemplazar: tamaño, tipo de enganche, colores.",
+      "prix": "",
+      "photo": "/images/accessoire-1.svg"
+    },
+    {
+      "nom": "Correa tejida",
+      "categorie": "Accesorios para carteras",
+      "description": "Ejemplo para reemplazar: largo, ancho, colores.",
+      "prix": "",
+      "photo": "/images/accessoire-2.svg"
+    },
+    {
+      "nom": "Bolso playero",
+      "categorie": "Carteras y bolsos",
+      "description": "Ejemplo para reemplazar: medidas, forro, cierre.",
+      "prix": "",
+      "photo": "/images/sac-1.svg"
+    },
+    {
+      "nom": "Cartera cruzada",
+      "categorie": "Carteras y bolsos",
+      "description": "Ejemplo para reemplazar: medidas, forro, cierre.",
+      "prix": "",
+      "photo": "/images/sac-2.svg"
+    }
+  ],
+  "commande": {
+    "titre": "Cómo hacer un encargo",
+    "etapes": [
+      {
+        "titre": "Me cuentas tu idea",
+        "texte": "Un modelo, una foto de inspiración, los colores y la talla."
+      },
+      {
+        "titre": "Te digo el precio y el tiempo",
+        "texte": "No empiezo nada sin tu confirmación."
+      },
+      {
+        "titre": "Tejo tu pieza",
+        "texte": "Te envío fotos mientras avanza."
+      },
+      {
+        "titre": "La recibes",
+        "texte": "Entrega personal o envío por encomienda, como te quede mejor."
+      }
+    ]
+  },
+  "apropos": {
+    "titre": "Detrás de Paraíso Azul",
+    "texte": "Ejemplo para reemplazar: preséntate en pocas frases. ¿Desde cuándo tejes? ¿Qué te gusta crear? ¿Qué hilos prefieres?",
+    "photo": "/images/portrait.svg"
+  },
+  "contact": {
+    "titre": "Hablemos de tu idea",
+    "texte": "Escríbeme con el modelo que te gusta, tus colores y la fecha en que lo necesitas.",
+    "whatsapp": "",
+    "instagram": "",
+    "email": "hola@ejemplo.com",
+    "ville": "Tu ciudad, Venezuela"
+  }
+}
